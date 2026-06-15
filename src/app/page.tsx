@@ -34,8 +34,8 @@ export default function Home() {
         <h1 className="text-[3rem] md:text-[5.5rem] leading-[0.95] mb-8 font-serif text-[#161616]">
           We eliminate repetitive <br/>spreadsheet <i className="text-[var(--color-excel)] italic">work.</i>
         </h1>
-        <p className="text-xl text-[#6b6b6b] max-w-3xl leading-relaxed mb-12">
-          You run a Canadian SME, not a data entry firm. We build engineered workflows that instantly reconcile your messy data—reducing manual effort by up to 95%.
+        <p className="text-xl md:text-2xl text-[#6b6b6b] leading-relaxed max-w-2xl font-serif">
+          <strong className="text-[#161616] font-bold">We reduce your manual data entry by up to 95%.</strong> We build engineered workflows for Canadian SMEs that instantly reconcile messy spreadsheets. We take your team out of the data entry cycle and get them back to operations.
         </p>
         <div className="flex flex-col sm:flex-row gap-6 items-center justify-center relative z-10">
           <a href="#contact" className="btn-primary px-10 py-4 text-base">Get a Free Audit</a>
