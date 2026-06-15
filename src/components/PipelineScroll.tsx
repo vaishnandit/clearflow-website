@@ -19,17 +19,19 @@ function MobileScroll3DImage({ src, alt }: { src: any, alt: string }) {
   const rotateX = useTransform(scrollYProgress, [0, 1], [45, 0]);
   const rotateY = useTransform(scrollYProgress, [0, 1], [-20, 0]);
   const scale = useTransform(scrollYProgress, [0, 1], [0.7, 1]);
+  const opacity = useTransform(scrollYProgress, [0, 0.8], [0, 1]);
 
   return (
-    <div ref={ref} className="w-full flex justify-center items-center lg:hidden min-h-[300px]" style={{ perspective: "1000px", WebkitPerspective: "1000px" }}>
+    <div ref={ref} className="w-full flex justify-center items-center lg:hidden" style={{ perspective: "1000px" }}>
       <motion.div 
-        style={{ rotateX, rotateY, scale, WebkitTransformStyle: "preserve-3d", transformStyle: "preserve-3d" }}
-        className="w-full max-w-[400px] mix-blend-darken"
+        style={{ rotateX, rotateY, scale, opacity }}
+        className="w-full max-w-[400px] drop-shadow-2xl mix-blend-darken"
       >
         <Image 
           src={src} 
           alt={alt} 
           className="w-full h-auto"
+          style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}
         />
       </motion.div>
     </div>
@@ -64,7 +66,9 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dataMessImg} alt="Messy Data in Excel" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+                <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
+              </div>
             </div>
           </div>
         </div>
@@ -86,7 +90,9 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={engineImg} alt="Engineered Processing Workflows" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+                <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
+              </div>
             </div>
           </div>
         </div>
@@ -108,7 +114,9 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dashboardImg} alt="Perfect Reconciliations Dashboard" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+                <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
+              </div>
             </div>
           </div>
         </div>
