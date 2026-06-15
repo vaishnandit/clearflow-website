@@ -24,7 +24,7 @@ function MobileScroll3DImage({ src, alt }: { src: any, alt: string }) {
     <div ref={ref} className="w-full flex justify-center items-center lg:hidden" style={{ perspective: "1000px" }}>
       <motion.div 
         style={{ rotateX, rotateY, scale }}
-        className="w-full max-w-[400px] drop-shadow-2xl mix-blend-darken"
+        className="w-full max-w-[400px] drop-shadow-2xl"
       >
         <Image 
           src={src} 
@@ -64,7 +64,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dataMessImg} alt="Messy Data in Excel" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
             </div>
           </div>
         </div>
@@ -86,7 +86,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={engineImg} alt="Engineered Processing Workflows" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
             </div>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dashboardImg} alt="Perfect Reconciliations Dashboard" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" />
+              <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
             </div>
           </div>
         </div>
