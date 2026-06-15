@@ -15,7 +15,7 @@ export default function Home() {
       <nav className="fixed top-0 w-full z-50 bg-[var(--color-cream)]/90 backdrop-blur-md border-b border-[#D3CFC3]">
         <div className="max-w-[1600px] mx-auto px-[5%] h-[90px] flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <Image src={logoImg} alt="ClearFlow Logo" className="w-10 h-10" />
+            <Image src={logoImg} alt="ClearFlow Logo" className="w-20 h-20" />
             <div className="logo text-[#161616] text-2xl font-bold">
               ClearFlow
             </div>
