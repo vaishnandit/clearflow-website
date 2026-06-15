@@ -9,6 +9,35 @@ import dataMessImg from "../../public/images/data_mess_clay_1781500110406.png";
 import engineImg from "../../public/images/engine_clay_v2_1781500391263.png";
 import dashboardImg from "../../public/images/dashboard_clay_v2_1781500412127.png";
 
+function MobileScroll3DImage({ src, alt }: { src: any, alt: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start 90%", "center center"]
+  });
+
+  const rotateX = useTransform(scrollYProgress, [0, 1], [45, 0]);
+  const rotateY = useTransform(scrollYProgress, [0, 1], [-20, 0]);
+  const scale = useTransform(scrollYProgress, [0, 1], [0.7, 1]);
+  const opacity = useTransform(scrollYProgress, [0, 0.8], [0, 1]);
+
+  return (
+    <div ref={ref} className="w-full flex justify-center items-center lg:hidden" style={{ perspective: "1000px" }}>
+      <motion.div 
+        style={{ rotateX, rotateY, scale, opacity }}
+        className="w-full max-w-[400px] drop-shadow-2xl mix-blend-darken"
+      >
+        <Image 
+          src={src} 
+          alt={alt} 
+          className="w-full h-auto"
+          style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}
+        />
+      </motion.div>
+    </div>
+  );
+}
+
 export default function PipelineScroll() {
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -34,8 +63,11 @@ export default function PipelineScroll() {
               Multiple CSV exports, formula errors, and hours of manual work. Your team is trapped in a cycle of repetitive data entry, increasing the risk of human error every single day.
             </p>
           </div>
-          <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          <div className="w-full lg:w-6/12 flex justify-center items-center relative">
+            <MobileScroll3DImage src={dataMessImg} alt="Messy Data in Excel" />
+            <div className="hidden lg:flex w-full justify-center items-center">
+              <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            </div>
           </div>
         </div>
 
@@ -53,8 +85,11 @@ export default function PipelineScroll() {
               We don't sell you another SaaS product. We build powerful automation scripts (VBA/Python) that silently run in the background of your existing Excel and Google Sheets files to fix broken processes permanently.
             </p>
           </div>
-          <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          <div className="w-full lg:w-6/12 flex justify-center items-center relative">
+            <MobileScroll3DImage src={engineImg} alt="Engineered Processing Workflows" />
+            <div className="hidden lg:flex w-full justify-center items-center">
+              <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            </div>
           </div>
         </div>
 
@@ -72,8 +107,11 @@ export default function PipelineScroll() {
               Clean data, accurate reporting, and 95% less manual effort. Your team gets their Fridays back, and you get complete confidence in your numbers.
             </p>
           </div>
-          <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          <div className="w-full lg:w-6/12 flex justify-center items-center relative">
+            <MobileScroll3DImage src={dashboardImg} alt="Perfect Reconciliations Dashboard" />
+            <div className="hidden lg:flex w-full justify-center items-center">
+              <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            </div>
           </div>
         </div>
 
