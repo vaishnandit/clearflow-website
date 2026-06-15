@@ -34,8 +34,10 @@ export default function Home() {
         <h1 className="text-[3rem] md:text-[5.5rem] leading-[0.95] mb-8 font-serif text-[#161616]">
           We eliminate repetitive <br/>spreadsheet <i className="text-[var(--color-excel)] italic">work.</i>
         </h1>
-        <p className="text-xl md:text-2xl text-[#6b6b6b] leading-relaxed max-w-2xl font-serif">
-          <strong className="text-[#161616] font-bold">We reduce your manual data entry by up to 95%.</strong> We build engineered workflows for Canadian SMEs that instantly reconcile messy spreadsheets. We take your team out of the data entry cycle and get them back to operations.
+        <p className="text-xl md:text-2xl text-[#6b6b6b] leading-relaxed max-w-2xl font-serif text-justify text-center md:text-justify">
+          <strong className="text-[#161616] font-bold">We reduce your manual data entry by up to 95%.</strong>
+          <br /><br />
+          We build engineered workflows for Canadian SMEs that instantly reconcile messy spreadsheets.
         </p>
         <div className="flex flex-col sm:flex-row gap-6 items-center justify-center relative z-10">
           <a href="#contact" className="btn-primary px-10 py-4 text-base">Get a Free Audit</a>
@@ -51,7 +53,7 @@ export default function Home() {
       <PipelineScroll />
 
       {/* Case Studies Section */}
-      <section id="case-studies" className="py-24 border-b border-[#D3CFC3] relative z-10 bg-[var(--color-cream)] overflow-hidden">
+      <section id="case-studies" className="py-16 lg:py-24 border-b border-[#D3CFC3] relative z-10 bg-[var(--color-cream)] overflow-hidden">
         <SnakeCurve direction="left" swings={2} />
         <div className="max-w-[1600px] mx-auto px-[5%] relative z-10">
           <h2 className="text-[4rem] font-serif mb-16 text-[#161616]">Sample Workflows</h2>
@@ -98,7 +100,7 @@ export default function Home() {
       </section>
 
       {/* The Industry Ledger */}
-      <section id="ledger" className="py-24 bg-[#E8E5DA] text-[#161616] border-b border-[#D3CFC3] relative z-10 overflow-hidden">
+      <section id="ledger" className="py-16 lg:py-24 bg-[#E8E5DA] text-[#161616] border-b border-[#D3CFC3] relative z-10 overflow-hidden">
         <SnakeCurve direction="right" swings={2} />
         <div className="max-w-[1600px] mx-auto px-[5%] relative z-10">
           <h2 className="text-[4rem] font-serif mb-16 text-[#161616]">The Industry Ledger</h2>
@@ -152,7 +154,7 @@ export default function Home() {
       </section>
 
       {/* Capabilities Section */}
-      <section id="services" className="py-20 border-b border-[#D3CFC3] relative z-10 bg-[var(--color-cream)] overflow-hidden">
+      <section id="services" className="py-16 lg:py-24 border-b border-[#D3CFC3] relative z-10 bg-[var(--color-cream)] overflow-hidden">
         <SnakeCurve direction="left" swings={2} />
         <div className="max-w-[1400px] mx-auto px-[5%] relative z-10">
           <h2 className="text-[3rem] font-serif mb-12 text-[#161616]">How we eliminate the work</h2>
@@ -186,11 +188,11 @@ export default function Home() {
       </section>
 
       {/* Trust / Guarantees Section */}
-      <section id="trust" className="py-24 bg-[#E8E5DA] text-[#161616] border-b border-[#D3CFC3] relative z-10 overflow-hidden">
+      <section id="trust" className="py-16 lg:py-24 bg-[#E8E5DA] text-[#161616] border-b border-[#D3CFC3] relative z-10 overflow-hidden">
         <SnakeCurve direction="right" swings={2} />
         <div className="max-w-[1600px] mx-auto px-[5%] relative z-10">
           <h2 className="text-[4rem] font-serif mb-16 text-[#161616]">The ClearFlow Guarantee</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
             <div className="bg-white p-10 border border-[#D3CFC3] shadow-[10px_10px_0px_rgba(0,0,0,0.03)] text-[#161616]">
               <h3 className="text-2xl font-serif mb-4 text-[var(--color-excel)]">100% Data Sovereignty</h3>
               <p className="text-[#6b6b6b] text-base">Data privacy is critical. We build templates and scripts that run entirely on your local machines or private cloud. Your data never leaves your organization, ensuring total compliance.</p>
@@ -208,9 +210,9 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 relative z-10 bg-[var(--color-cream)] overflow-hidden">
+      <section id="contact" className="py-16 lg:py-24 relative z-10 bg-[var(--color-cream)] overflow-hidden">
         <SnakeCurve direction="left" swings={2} />
-        <div className="max-w-[1600px] mx-auto px-[5%] grid grid-cols-1 md:grid-cols-2 gap-16 relative z-10">
+        <div className="max-w-[1600px] mx-auto px-[5%] grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 relative z-10">
           <div className="bg-white p-12 lg:p-16 border border-[#D3CFC3] shadow-[10px_10px_0px_rgba(0,0,0,0.03)] relative z-10 flex flex-col justify-center">
             <h2 className="text-[3rem] lg:text-[4rem] font-serif mb-8 text-[#161616] leading-[1]">Free Spreadsheet Audit</h2>
             <p className="text-lg lg:text-xl text-[#6b6b6b] mb-6 leading-relaxed">We deliver fixed-price, engineered solutions. A custom workflow typically costs the equivalent of a data-entry clerk's salary for one month—but it works forever. Projects start at $800.</p>

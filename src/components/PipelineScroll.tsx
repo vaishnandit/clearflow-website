@@ -47,11 +47,11 @@ export default function PipelineScroll() {
       {/* Center Pipeline Line (Zigzag SVG) */}
       <SnakeCurve direction="right" swings={3} />
 
-      <div className="max-w-[1600px] mx-auto px-6 py-24 flex flex-col gap-24 relative z-10">
+      <div className="max-w-[1600px] mx-auto px-[5%] py-16 lg:py-24 flex flex-col gap-16 lg:gap-32 relative z-10">
 
         {/* Section 1: The Problem */}
         <div className="w-full flex flex-col lg:flex-row items-center justify-between relative z-10 gap-12">
-          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+          <div className="w-full lg:w-5/12 text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#D83B01]/20 bg-[#D83B01]/5 text-[#D83B01] text-xs font-semibold uppercase tracking-widest mb-6">
               <span className="w-2 h-2 rounded-full bg-[#D83B01]"></span> The Problem
             </div>
@@ -73,7 +73,7 @@ export default function PipelineScroll() {
 
         {/* Section 2: The Engine */}
         <div className="w-full flex flex-col lg:flex-row-reverse items-center justify-between relative z-10 gap-12">
-          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+          <div className="w-full lg:w-5/12 text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#161616]/20 bg-[#161616]/5 text-[#161616] text-xs font-semibold uppercase tracking-widest mb-6">
               <span className="w-2 h-2 rounded-full bg-[#161616]"></span> The Solution
             </div>
@@ -95,7 +95,7 @@ export default function PipelineScroll() {
 
         {/* Section 3: The Output */}
         <div className="w-full flex flex-col lg:flex-row items-center justify-between relative z-10 gap-12">
-          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+          <div className="w-full lg:w-5/12 text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#107C41]/20 bg-[#107C41]/5 text-[#107C41] text-xs font-semibold uppercase tracking-widest mb-6">
               <span className="w-2 h-2 rounded-full bg-[#107C41]"></span> The Result
             </div>
