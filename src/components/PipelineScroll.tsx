@@ -5,6 +5,9 @@ import { useScroll, useTransform, motion } from "framer-motion";
 import { ScrambleText } from "./ScrambleText";
 import { SnakeCurve } from "./SnakeCurve";
 import Image from "next/image";
+import dataMessImg from "../../public/images/data_mess_clay_1781500110406.png";
+import engineImg from "../../public/images/engine_clay_v2_1781500391263.png";
+import dashboardImg from "../../public/images/dashboard_clay_v2_1781500412127.png";
 
 export default function PipelineScroll() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -32,7 +35,7 @@ export default function PipelineScroll() {
             </p>
           </div>
           <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src="/images/data_mess_clay_1781500110406.png" alt="Messy Data in Excel" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
           </div>
         </div>
 
@@ -51,7 +54,7 @@ export default function PipelineScroll() {
             </p>
           </div>
           <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src="/images/engine_clay_v2_1781500391263.png" alt="Engineered Processing Workflows" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
           </div>
         </div>
 
@@ -70,7 +73,7 @@ export default function PipelineScroll() {
             </p>
           </div>
           <div className="w-full lg:w-6/12 flex justify-center items-center">
-            <Image src="/images/dashboard_clay_v2_1781500412127.png" alt="Perfect Reconciliations Dashboard" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+            <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
           </div>
         </div>
 
