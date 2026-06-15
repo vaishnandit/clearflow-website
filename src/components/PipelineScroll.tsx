@@ -25,13 +25,12 @@ function MobileScroll3DImage({ src, alt }: { src: any, alt: string }) {
     <div ref={ref} className="w-full flex justify-center items-center lg:hidden" style={{ perspective: "1000px" }}>
       <motion.div 
         style={{ rotateX, rotateY, scale, opacity }}
-        className="w-full max-w-[400px] drop-shadow-2xl mix-blend-darken"
+        className="w-full max-w-[400px] drop-shadow-2xl"
       >
         <Image 
           src={src} 
           alt={alt} 
           className="w-full h-auto"
-          style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}
         />
       </motion.div>
     </div>
@@ -66,7 +65,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dataMessImg} alt="Messy Data in Excel" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+              <div className="w-full max-w-[600px]">
                 <Image src={dataMessImg} alt="Messy Data in Excel" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
               </div>
             </div>
@@ -90,7 +89,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={engineImg} alt="Engineered Processing Workflows" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+              <div className="w-full max-w-[600px]">
                 <Image src={engineImg} alt="Engineered Processing Workflows" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
               </div>
             </div>
@@ -114,7 +113,7 @@ export default function PipelineScroll() {
           <div className="w-full lg:w-6/12 flex justify-center items-center relative">
             <MobileScroll3DImage src={dashboardImg} alt="Perfect Reconciliations Dashboard" />
             <div className="hidden lg:flex w-full justify-center items-center">
-              <div className="w-full max-w-[600px] mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }}>
+              <div className="w-full max-w-[600px]">
                 <Image src={dashboardImg} alt="Perfect Reconciliations Dashboard" className="w-full h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out" />
               </div>
             </div>
