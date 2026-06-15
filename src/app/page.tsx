@@ -104,7 +104,7 @@ export default function Home() {
           <h2 className="text-[4rem] font-serif mb-16 text-[#161616]">The Industry Ledger</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 border-t border-l border-[#D3CFC3]">
             {/* Column 1 */}
-            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col">
+            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col bg-[#E8E5DA] relative z-10">
               <div className="font-serif text-[2rem] mb-6">01. Logistics & Fleet</div>
               <p className="text-[#6b6b6b] mb-12 flex-grow text-base">Stop manually cross-referencing driver logs with fuel receipts and dispatch software.</p>
               <div className="flex flex-col gap-2 border-t border-[#D3CFC3] pt-6 mt-auto">
@@ -115,7 +115,7 @@ export default function Home() {
               </div>
             </article>
             {/* Column 2 */}
-            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col">
+            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col bg-[#E8E5DA] relative z-10">
               <div className="font-serif text-[2rem] mb-6">02. Medical Clinics</div>
               <p className="text-[#6b6b6b] mb-12 flex-grow text-base">End the nightmare of copy-pasting patient intake forms into billing software at month-end.</p>
               <div className="flex flex-col gap-2 border-t border-[#D3CFC3] pt-6 mt-auto">
@@ -126,7 +126,7 @@ export default function Home() {
               </div>
             </article>
             {/* Column 3 */}
-            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col">
+            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col bg-[#E8E5DA] relative z-10">
               <div className="font-serif text-[2rem] mb-6">03. Trades & Constr.</div>
               <p className="text-[#6b6b6b] mb-12 flex-grow text-base">Automatically calculate job profitability by syncing raw material costs with hourly labor sheets.</p>
               <div className="flex flex-col gap-2 border-t border-[#D3CFC3] pt-6 mt-auto">
@@ -137,7 +137,7 @@ export default function Home() {
               </div>
             </article>
             {/* Column 4 */}
-            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col">
+            <article className="p-10 border-r border-b border-[#D3CFC3] flex flex-col bg-[#E8E5DA] relative z-10">
               <div className="font-serif text-[2rem] mb-6">04. Accounting</div>
               <p className="text-[#6b6b6b] mb-12 flex-grow text-base">Stop wasting billable hours manually reconciling disjointed bank exports and ledger entries.</p>
               <div className="flex flex-col gap-2 border-t border-[#D3CFC3] pt-6 mt-auto">
@@ -211,14 +211,14 @@ export default function Home() {
       <section id="contact" className="py-24 relative z-10 bg-[var(--color-cream)] overflow-hidden">
         <SnakeCurve direction="left" swings={2} />
         <div className="max-w-[1600px] mx-auto px-[5%] grid grid-cols-1 md:grid-cols-2 gap-16 relative z-10">
-          <div>
-            <h2 className="text-[4rem] font-serif mb-8 text-[#161616]">Free Spreadsheet Audit</h2>
-            <p className="text-xl text-[#6b6b6b] mb-6">We deliver fixed-price, engineered solutions. A custom workflow typically costs the equivalent of a data-entry clerk's salary for one month—but it works forever. Projects start at $800.</p>
-            <p className="text-xl text-[#6b6b6b] mb-6">Describe your broken process below, or let's hop on a screen share. We will return a technical assessment and exact time-saving estimates within 24 hours.</p>
-            <p className="text-lg font-semibold text-[#161616]">Prefer email? Reach us at <a href="mailto:clearflowagency@gmail.com" className="text-[var(--color-excel)] hover:underline">clearflowagency@gmail.com</a></p>
+          <div className="bg-white p-12 lg:p-16 border border-[#D3CFC3] shadow-[10px_10px_0px_rgba(0,0,0,0.03)] relative z-10 flex flex-col justify-center">
+            <h2 className="text-[3rem] lg:text-[4rem] font-serif mb-8 text-[#161616] leading-[1]">Free Spreadsheet Audit</h2>
+            <p className="text-lg lg:text-xl text-[#6b6b6b] mb-6 leading-relaxed">We deliver fixed-price, engineered solutions. A custom workflow typically costs the equivalent of a data-entry clerk's salary for one month—but it works forever. Projects start at $800.</p>
+            <p className="text-lg lg:text-xl text-[#6b6b6b] mb-8 leading-relaxed">Describe your broken process below, or let's hop on a screen share. We will return a technical assessment and exact time-saving estimates within 24 hours.</p>
+            <p className="text-base lg:text-lg font-semibold text-[#161616] mt-auto">Prefer email? Reach us at <a href="mailto:clearflowagency@gmail.com" className="text-[var(--color-excel)] hover:underline">clearflowagency@gmail.com</a></p>
           </div>
           
-          <form className="flex flex-col gap-8" action="https://api.web3forms.com/submit" method="POST">
+          <form className="flex flex-col gap-8 bg-white p-12 lg:p-16 border border-[#D3CFC3] shadow-[10px_10px_0px_rgba(0,0,0,0.03)] relative z-10" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="06ab4a46-b163-44fc-8fb2-90452d51fa8a" />
             <input type="hidden" name="subject" value="New ClearFlow Website Inquiry" />
             <input type="hidden" name="from_name" value="ClearFlow Website" />
