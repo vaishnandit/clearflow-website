@@ -2,6 +2,7 @@ import Link from "next/link";
 import PipelineScroll from "@/components/PipelineScroll";
 import { SnakeCurve } from "@/components/SnakeCurve";
 import Image from "next/image";
+import logoImg from "../../public/images/clearflow_logo_final.png";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <nav className="fixed top-0 w-full z-50 bg-[var(--color-cream)]/90 backdrop-blur-md border-b border-[#D3CFC3]">
         <div className="max-w-[1600px] mx-auto px-[5%] h-[90px] flex items-center justify-between">
           <div className="flex items-center gap-3">
+            <Image src={logoImg} alt="ClearFlow Logo" className="w-8 h-8" />
             <div className="logo text-[#161616] text-2xl font-bold">
               ClearFlow
             </div>
@@ -250,8 +252,11 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="py-12 border-t border-[#D3CFC3] relative z-10 bg-[#161616] text-[#F4F1E9] overflow-hidden">
-        <div className="max-w-[1600px] mx-auto px-[5%] flex flex-col md:flex-row justify-between items-center gap-4">
-          <div className="font-serif text-3xl font-bold">ClearFlow</div>
+        <div className="max-w-[1600px] mx-auto px-[5%] flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="flex items-center gap-3">
+            <Image src={logoImg} alt="ClearFlow Logo" className="w-10 h-10" />
+            <div className="font-serif text-3xl font-bold">ClearFlow</div>
+          </div>
           <div className="text-sm text-[#6b6b6b] uppercase tracking-[0.05em]">Engineered in Canada. &copy; 2026</div>
         </div>
       </footer>
