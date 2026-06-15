@@ -1,0 +1,80 @@
+"use client";
+
+import React, { useRef } from "react";
+import { useScroll, useTransform, motion } from "framer-motion";
+import { ScrambleText } from "./ScrambleText";
+import { SnakeCurve } from "./SnakeCurve";
+import Image from "next/image";
+
+export default function PipelineScroll() {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  return (
+    <section ref={containerRef} className="relative w-full overflow-hidden bg-[var(--color-cream)]">
+      
+      {/* Center Pipeline Line (Zigzag SVG) */}
+      <SnakeCurve direction="right" swings={3} />
+
+      <div className="max-w-[1600px] mx-auto px-6 py-24 flex flex-col gap-24 relative z-10">
+
+        {/* Section 1: The Problem */}
+        <div className="w-full flex flex-col lg:flex-row items-center justify-between relative z-10 gap-12">
+          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#D83B01]/20 bg-[#D83B01]/5 text-[#D83B01] text-xs font-semibold uppercase tracking-widest mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#D83B01]"></span> The Problem
+            </div>
+            <h2 className="text-[3.5rem] font-serif mb-4 text-[#161616] leading-tight mt-6">
+              <ScrambleText text="Messy Data" /> <br />
+              <ScrambleText text="in Excel" />
+            </h2>
+            <p className="text-xl text-[#6b6b6b] leading-relaxed">
+              Multiple CSV exports, formula errors, and hours of manual work. Your team is trapped in a cycle of repetitive data entry, increasing the risk of human error every single day.
+            </p>
+          </div>
+          <div className="w-full lg:w-6/12 flex justify-center items-center">
+            <Image src="/images/data_mess_clay_1781500110406.png" alt="Messy Data in Excel" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          </div>
+        </div>
+
+        {/* Section 2: The Engine */}
+        <div className="w-full flex flex-col lg:flex-row-reverse items-center justify-between relative z-10 gap-12">
+          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#161616]/20 bg-[#161616]/5 text-[#161616] text-xs font-semibold uppercase tracking-widest mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#161616]"></span> The Solution
+            </div>
+            <h2 className="text-[3.5rem] font-serif mb-4 text-[#161616] leading-tight mt-6">
+              <ScrambleText text="Engineered" /> <br />
+              <ScrambleText text="Workflows" />
+            </h2>
+            <p className="text-xl text-[#6b6b6b] leading-relaxed">
+              We don't sell you another SaaS product. We build powerful automation scripts (VBA/Python) that silently run in the background of your existing Excel and Google Sheets files to fix broken processes permanently.
+            </p>
+          </div>
+          <div className="w-full lg:w-6/12 flex justify-center items-center">
+            <Image src="/images/engine_clay_v2_1781500391263.png" alt="Engineered Processing Workflows" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          </div>
+        </div>
+
+        {/* Section 3: The Output */}
+        <div className="w-full flex flex-col lg:flex-row items-center justify-between relative z-10 gap-12">
+          <div className="w-full lg:w-5/12 text-left mb-12 lg:mb-0">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#107C41]/20 bg-[#107C41]/5 text-[#107C41] text-xs font-semibold uppercase tracking-widest mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#107C41]"></span> The Result
+            </div>
+            <h2 className="text-[3.5rem] font-serif mb-4 text-[#161616] leading-tight mt-6">
+              <ScrambleText text="Perfect" /> <br />
+              <ScrambleText text="Reconciliations" />
+            </h2>
+            <p className="text-xl text-[#6b6b6b] leading-relaxed">
+              Clean data, accurate reporting, and 95% less manual effort. Your team gets their Fridays back, and you get complete confidence in your numbers.
+            </p>
+          </div>
+          <div className="w-full lg:w-6/12 flex justify-center items-center">
+            <Image src="/images/dashboard_clay_v2_1781500412127.png" alt="Perfect Reconciliations Dashboard" width={800} height={800} className="w-full max-w-[600px] h-auto drop-shadow-2xl hover:-translate-y-4 transition-transform duration-700 ease-out mix-blend-darken" style={{ WebkitMaskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)', maskImage: 'radial-gradient(circle at center, black 45%, transparent 70%)' }} />
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
